@@ -1,47 +1,22 @@
 Welcome to the iris wiki!
 
-# TODO
+# Getting started
 
-## 12 Forms and evaluation
-- [ ] functionp
-- [ ] function
-- [x] lambda
-- [ ] labels
-- [ ] flet
-- [ ] apply
-- [ ] funcall
+```shell
+$ iris
+Iris ISLisp Interpreter Commit HEAD on go1.10
+Copyright 2017 asciian All Rights Reserved.
+>>> 
+```
 
-- [ ] defconstant
-- [ ] defglobal
-- [ ] defdynamic
-- [ ] defun
+```shell
+$ echo '(+ 1 1)' | iris
+$ iris <(echo '(+ 1 1)')
+```
 
-## 13 Predicates
-- [ ] t
-- [ ] nil
+```shell
+$ iris source.lisp
+$ iris < source.lisp
+$ cat source.lisp | iris
+```
 
-- [ ] basic-array*-p
-- [ ] basic-array-p
-- [ ] basic-vector-p
-- [ ] characterp
-- [ ] consp
-- [ ] floatp
-- [ ] functionp
-- [ ] general-array*-p
-- [ ] general-vector-p
-- [ ] generic-function-p
-- [ ] integerp
-- [ ] listp
-- [ ] null
-- [ ] numberp
-- [ ] streamp
-- [ ] stringp
-- [ ] symbollp
-
-- [ ] eq
-- [ ] eql
-- [ ] equal
-
-- [ ] not
-- [ ] and
-- [ ] or
